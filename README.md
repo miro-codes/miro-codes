@@ -1,8 +1,6 @@
-# Miroslaw Helmke
+# Miro Code
 
-Softwareentwickler. Offen für jedes Projekt: Ich arbeite mich schnell in neue Technologien und Fachgebiete ein und bringe Projekte zuverlässig bis zum Release. Hauptsächlich mit Rust und TypeScript.
-
-Portfolio: [miro-helmke.github.io](https://miro-helmke.github.io)
+Ich baue Software, am liebsten mit Rust, TypeScript und Blood.
 
 ### Neu: Sanguine
 
