@@ -12,6 +12,7 @@ Portfolio: [miro-helmke.github.io](https://miro-helmke.github.io)
 
 <a href="https://github.com/miro-helmke/sanguine#how-fast-it-is">
   <picture>
+    <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/miro-helmke/sanguine/main/assets/speed-small.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miro-helmke/sanguine/main/assets/speed-dark.svg">
     <img src="https://raw.githubusercontent.com/miro-helmke/sanguine/main/assets/speed-light.svg" width="100%" alt="Sekunden für ein Bild: 0,6 auf einem AMD EPYC 9V45, 1,1 auf einem Intel Xeon 8573C, 1,2 auf einem Apple M1, 2,3 auf einem AMD EPYC 7763">
   </picture>
