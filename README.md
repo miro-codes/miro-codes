@@ -29,6 +29,12 @@ Ich baue Software, am liebsten mit Rust, TypeScript und Blood.
 | **[RustScreen](https://github.com/miro-codes/rustscreen)** | Selbst gehostete Bildschirmfreigabe und Fernsteuerung im Browser, Zugriff über Code und PIN ohne Portweiterleitung. | Rust · axum · tokio · ffmpeg · WebCodecs |
 | **[InfinityNotes](https://github.com/miro-codes/InfinityNotes)** | Lokaler Arbeitsbereich auf einer unendlichen Canvas für Notizen, Aufgaben und Projektplanung, mit optionaler KI-Unterstützung. | Tauri 2 · Rust · React · SQLite |
 
+### Beiträge zu Open Source
+
+| Projekt | Mein Beitrag | Technologien |
+|---|---|---|
+| **[Blood Browser](https://github.com/context-dot-dev/blood-browser)** | Der MCP-Server beendet sich bei zu großen Anfragen nicht mehr, sondern antwortet mit einer Fehlermeldung ([#849](https://github.com/context-dot-dev/blood-browser/pull/849)). [Alle angenommenen Beiträge](https://github.com/context-dot-dev/blood-browser/pulls?q=is%3Apr+author%3Amiro-codes+is%3Amerged) | Blood · MCP |
+
 ### Technologien
 
 - **Sprachen:** Rust, TypeScript, Blood
